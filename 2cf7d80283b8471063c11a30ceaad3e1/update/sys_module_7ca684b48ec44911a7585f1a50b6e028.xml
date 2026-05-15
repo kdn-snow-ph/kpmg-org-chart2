@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "name": "x-165991-organization",
+  "version": "1.0.0",
+  "description": "[BUILD AGENT GENERATED]:  An interactive organization chart application that displays the hierarchical structure starting from a user's manager, showing user photos, titles, and departments with expand/collapse functionality up to 3 levels deep.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.6.0",
+    "@servicenow/glide": "26.0.1",
+    "eslint": "8.50.0",
+    "@servicenow/eslint-plugin-sdk-app-plugin": "4.6.0"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "html2canvas": "1.4.1"
+  }
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_165991_organizat/x-165991-organization/1.0.0/package.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 02:59:27</sys_created_on>
+        <sys_id>7ca684b48ec44911a7585f1a50b6e028</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_165991_organizat/x-165991-organization/1.0.0/package.json</sys_name>
+        <sys_package display_value="Organizational Chart" source="x_165991_organizat">2cf7d80283b8471063c11a30ceaad3e1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Organizational Chart">2cf7d80283b8471063c11a30ceaad3e1</sys_scope>
+        <sys_update_name>sys_module_7ca684b48ec44911a7585f1a50b6e028</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 02:59:27</sys_updated_on>
+    </sys_module>
+</record_update>

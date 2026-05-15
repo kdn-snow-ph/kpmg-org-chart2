@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:28fbb1d4-a73d-4a7e-93ea-82f0652b5cc4",
+  "metadata": {
+    "timestamp": "2026-05-15T04:13:33.634Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.6.0",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-165991-organization",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-165991-organization@1.0.0?sys_scope_id=2cf7d80283b8471063c11a30ceaad3e1",
+      "description": "[BUILD AGENT GENERATED]:  An interactive organization chart application that displays the hierarchical structure starting from a user's manager, showing user photos, titles, and departments with expand/collapse functionality up to 3 levels deep.",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-165991-organization@1.0.0?sys_scope_id=2cf7d80283b8471063c11a30ceaad3e1"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-165991-organization@1.0.0?sys_scope_id=2cf7d80283b8471063c11a30ceaad3e1"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_165991_organizat/x-165991-organization/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 02:59:27</sys_created_on>
+        <sys_id>ac452b0e2f8b498cacfd3fedc66bfe3a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_165991_organizat/x-165991-organization/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Organizational Chart" source="x_165991_organizat">2cf7d80283b8471063c11a30ceaad3e1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Organizational Chart">2cf7d80283b8471063c11a30ceaad3e1</sys_scope>
+        <sys_update_name>sys_module_ac452b0e2f8b498cacfd3fedc66bfe3a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 02:59:27</sys_updated_on>
+    </sys_module>
+</record_update>

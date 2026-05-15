@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application">
+    <sys_ui_application action="DELETE">
+        <active>true</active>
+        <hint/>
+        <name>Organizational Chart</name>
+        <order/>
+        <roles/>
+        <sys_class_name>sys_ui_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 04:26:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f39dac82837c471063c11a30ceaad331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Organizational Chart</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Organization" source="x_165991_organizat">2cf7d80283b8471063c11a30ceaad3e1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Organization">2cf7d80283b8471063c11a30ceaad3e1</sys_scope>
+        <sys_update_name>sys_ui_application_f39dac82837c471063c11a30ceaad331</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 04:26:59</sys_updated_on>
+    </sys_ui_application>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Organizational Chart">2cf7d80283b8471063c11a30ceaad3e1</application>
+        <file_path/>
+        <instance_id>c76319ab1b523990699443f4bd4bcbed</instance_id>
+        <instance_name>dev210634</instance_name>
+        <name>sys_ui_application_f39dac82837c471063c11a30ceaad331</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_application"><sys_ui_application action="INSERT_OR_UPDATE"><active>true</active><hint/><name>Organizational Chart</name><order/><roles/><sys_class_name>sys_ui_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-05-13 04:26:59</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f39dac82837c471063c11a30ceaad331</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Organizational Chart</sys_name><sys_overrides/><sys_package display_value="Organization" source="x_165991_organizat">2cf7d80283b8471063c11a30ceaad3e1</sys_package><sys_policy/><sys_scope display_value="Organization">2cf7d80283b8471063c11a30ceaad3e1</sys_scope><sys_update_name>sys_ui_application_f39dac82837c471063c11a30ceaad331</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-05-13 04:26:59</sys_updated_on></sys_ui_application></record_update>]]></payload>
+        <payload_hash>-409089243</payload_hash>
+        <record_name>Organizational Chart</record_name>
+        <reverted_from/>
+        <source>78f71c0283b8471063c11a30ceaad398</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 04:26:59</sys_created_on>
+        <sys_id>46bda0c2837c471063c11a30ceaad336</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19e1f9689120000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 04:26:59</sys_updated_on>
+        <type>Application Menu</type>
+        <update_guid>02bda0c2477c4710144e7d82e9511d35</update_guid>
+        <update_guid_history>02bda0c2477c4710144e7d82e9511d35:-409089243</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-05-13 04:33:02</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_application">sys_ui_application</sys_db_object>
+        <sys_id>3f4fd15b720146bdb49c14aff2d7be39</sys_id>
+        <sys_metadata>f39dac82837c471063c11a30ceaad331</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Organizational Chart</sys_name>
+        <sys_package display_value="Organizational Chart" source="x_165991_organizat">2cf7d80283b8471063c11a30ceaad3e1</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Organizational Chart">2cf7d80283b8471063c11a30ceaad3e1</sys_scope>
+        <sys_scope_delete display_value="">4186e8b6023d49f093240936ad1bd7f1</sys_scope_delete>
+        <sys_update_name>sys_ui_application_f39dac82837c471063c11a30ceaad331</sys_update_name>
+        <sys_update_version display_value="sys_ui_application_f39dac82837c471063c11a30ceaad331">46bda0c2837c471063c11a30ceaad336</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-05-13 04:33:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
